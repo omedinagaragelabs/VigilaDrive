@@ -1,0 +1,6 @@
+{
+  "name": "VigilaDrive",
+  "description": "Prueba rápida de reacción para camioneros antes de conducir.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
